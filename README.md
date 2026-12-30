@@ -13,6 +13,7 @@ I build web apps end to end, from the database schema to the interface people us
 | **[Benna](https://github.com/nai-oussama/benna-saas)** · [live](https://benna-web.vercel.app) | Multi-tenant restaurant ordering platform. Customers scan a table QR code to order; staff run menus, orders, kitchen queue, analytics and reviews from a dashboard. | Next.js · NestJS · Prisma · PostgreSQL · Supabase |
 | **[Pathways](https://github.com/nai-oussama/learning-hub)** · [live](https://learning-hub-rosy.vercel.app) | Self-paced learning platform with three programs (web dev, AI engineering, algorithms), in-browser code playgrounds and synced progress. | JavaScript · Supabase · Vercel Sandbox |
 | **[Mawred](https://github.com/nai-oussama/hackathon-mawred)** | Hackathon project: AI decision support that scores any location in Algeria for solar, wind and water, and recommends a sustainable project. | React · Python · Leaflet · LLM APIs |
+| **[AVL Text Set Operations](https://github.com/nai-oussama/avl-text-set-operations)** | University lab: loads text into AVL trees and computes union, intersection and difference of sentences or paragraphs. | C · AVL trees |
 
 ---
 
